@@ -110,7 +110,7 @@ breaks:
 enable_team_arrangement: True # Set true to enable team arrangement
 tesseract_cmd: 'C:\\Program Files\\Tesseract-OCR\\tesseract.exe' # Set tesseract execute (path to exe)
 teams: # Set teams with array
-  - # screen 1 (No need to sort by screen. It will automatically map to the screen.)
+  yourProfileName:
     a: # Team name
       heros: # Heroes in team
         - 699997 # hero id (You can get the ID at the top of the card.)
@@ -142,7 +142,7 @@ teams: # Set teams with array
         - 699999
       fight_map_10: True
     ---
-  - # screen 2 (No need to sort by screen. It will automatically map to the screen.)
+  yourProfileName:
     a: # Team name
       heros: # Heroes in team
         - 789997 # hero id (You can get the ID at the top of the card.)
